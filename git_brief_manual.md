@@ -188,3 +188,17 @@ ssh -T git@github.com
 如果要在另一台电脑上使用同样的 SSH 密钥，需要将公钥添加到 GitHub 账户中。
 
 将 ~/.ssh/id_rsa复制到另一台电脑的 ~/.ssh/目录下。第一次使用时会询问是否信任该密钥，输入 yes 确认。
+
+## Trae 云端项目怎么上传到github
+```bash
+1. 创建一个空的 GitHub 仓库(如 android_floatclock)
+2. 告诉Trae同步到git@github.com:chenjunhui/android_floatclock.git
+3. Trae会常见相关文件并提交到GitHub，但是会因为没有私钥提交失败
+4. 告诉Trae同步到本地
+5. Trae打包项目生成.bundle文件
+6. 下载.bundle文件
+7. git clone android_floatclock.bundle android_floatclock
+8. cd android_floatclock
+9. git remote set-url origin git@github.com:chenjunhui/android_floatclock.git
+10. git push -u origin master
+```
