@@ -79,8 +79,8 @@ git branch -d <分支名>
 ### 首次推送时需添加远程仓库
 
 ```bash
-git remote add origin <远程地址>
-git remote add origin https://github.com/chenjunhui/brief_manual.git
+git remote set-url origin <远程地址>
+git remote set-url origin git@github.com:chenjunhui/brief_manual.git
 git push -u origin master
 ```
 
@@ -189,7 +189,7 @@ ssh -T git@github.com
 
 将 ~/.ssh/id_rsa复制到另一台电脑的 ~/.ssh/目录下。第一次使用时会询问是否信任该密钥，输入 yes 确认。
 
-## Trae 云端项目怎么上传到github
+## Trae 云端项目上传到github
 ```bash
 1. 创建一个空的 GitHub 仓库(如 android_floatclock)
 2. 告诉Trae同步到git@github.com:chenjunhui/android_floatclock.git
