@@ -202,3 +202,6 @@ ssh -T git@github.com
 9. git remote set-url origin git@github.com:chenjunhui/android_floatclock.git
 10. git push -u origin master
 ```
+
+## 链接
+[菜鸟 Git 教程](https://www.runoob.com/git/git-tutorial.html)
